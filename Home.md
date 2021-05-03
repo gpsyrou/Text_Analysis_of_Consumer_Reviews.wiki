@@ -8,3 +8,4 @@ Useful links:
 ### 4) https://www.machinelearningplus.com/nlp/topic-modeling-gensim-python/#6importnewsgroupsdata
 ### 5) https://medium.com/mlreview/topic-modeling-with-scikit-learn-e80d33668730
 ### 6) https://towardsdatascience.com/latent-dirichlet-allocation-lda-9d1cd064ffa2
+### 7) https://www.kdnuggets.com/2019/09/overview-topics-extraction-python-latent-dirichlet-allocation.html

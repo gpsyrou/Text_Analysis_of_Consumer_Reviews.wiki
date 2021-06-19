@@ -13,3 +13,4 @@ Useful links:
 #### 9) https://radimrehurek.com/gensim/auto_examples/tutorials/run_word2vec.html#sphx-glr-auto-examples-tutorials-run-word2vec-py
 #### 10) https://towardsdatascience.com/light-on-math-machine-learning-intuitive-guide-to-latent-dirichlet-allocation-437c81220158
 #### 11) https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf (original paper)
+#### 12) https://markroxor.github.io/gensim/static/notebooks/gensim_news_classification.html

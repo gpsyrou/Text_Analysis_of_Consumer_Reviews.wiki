@@ -14,3 +14,4 @@ Useful links:
 #### 10) https://towardsdatascience.com/light-on-math-machine-learning-intuitive-guide-to-latent-dirichlet-allocation-437c81220158
 #### 11) https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf (original paper)
 #### 12) https://markroxor.github.io/gensim/static/notebooks/gensim_news_classification.html
+#### 13) https://medium.com/nanonets/topic-modeling-with-lsa-psla-lda-and-lda2vec-555ff65b0b05
